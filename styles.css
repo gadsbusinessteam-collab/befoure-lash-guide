@@ -349,3 +349,40 @@ h1{line-height:1.08}
 .hero h1 em{font-weight:400}
 @media(max-width:959px){h1,h2{letter-spacing:-.015em}}
 h1,h2,h3,.q,.rv q,.optin-top b,.node b{font-variant-numeric:lining-nums}
+
+/* ===== Readability pass: serif only for big H1/H2, no italics, everything else in Inter ===== */
+h1 em,h2 em,h3 em,.dark h2 em{font-style:normal;font-weight:inherit}
+h1,h2{font-weight:500;letter-spacing:-.015em}
+h3,.turn h3,.match h3{font-family:var(--sans);font-weight:600;letter-spacing:-.01em;font-size:20px;line-height:1.3}
+.turn h3{font-size:clamp(20px,4.6vw,24px)}
+.q{font:600 17px/1.35 var(--sans)}
+.optin-top b{font:600 15px/1.3 var(--sans)}
+.node b{font:600 13.5px/1.2 var(--sans)}
+.core{font:700 11.5px/1.2 var(--sans)}
+.core small{font-size:8.5px}
+.rv q{font:600 16.5px/1.4 var(--sans)}
+.faq summary{font:600 16px/1.4 var(--sans)}
+.vid figcaption b{font:600 15px/1.2 var(--sans)}
+.founder blockquote{font:500 clamp(18px,4vw,23px)/1.55 var(--sans);font-style:normal;color:var(--ink)}
+.founder blockquote::before{font-family:var(--serif)}
+.learn li::before{font:700 18px/1.3 var(--sans);color:var(--gold-text)}
+.learn li.key::before{color:var(--gold)}
+.next li::before,.who i,.inbox .av{font-family:var(--sans);font-weight:600}
+.tl h3{font:600 20px/1.3 var(--sans);font-style:normal;color:#fff}
+.formula li{font:500 15px/1.35 var(--sans)}
+.strip b{font:700 20px/1.2 var(--sans);letter-spacing:-.01em}
+.calc label output{font:700 18px/1 var(--sans)}
+.calc-out .big{font-family:var(--sans);font-weight:700;letter-spacing:-.03em}
+.calc-out .vs b{font:700 20px/1.2 var(--sans)}
+.price b{font:700 36px/1 var(--sans);letter-spacing:-.02em}
+.summary b{font:700 20px/1 var(--sans)}
+.cycle-copy p,.hero .sub,.head p{color:var(--text)}
+.dark .head p{color:#c4bbb0}
+@media(max-width:959px){
+  body{font-size:16px}
+  .hero h1{font-size:clamp(30px,8.2vw,38px);line-height:1.12}
+  h2{font-size:clamp(27px,7vw,34px);line-height:1.15}
+  .label{font-size:11px;letter-spacing:.18em}
+  .fine{font-size:13px}
+  .opt span{font-size:12.5px}
+}
