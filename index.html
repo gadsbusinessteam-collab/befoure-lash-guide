@@ -3,339 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Befoure Lash Guide Concept</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<title>Free Natural Lash Guide | Befoure</title>
+<meta name="description" content="The 7 lash mistakes keeping your natural lashes thin, plus the 10-second nightly fix. A free 12-page guide from an 18-year lash artist.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* Layout: single-goal lead page. Hero with inline opt-in, then problem → cause → guide → proof → FAQ → final opt-in. Light, clinical-clean, black CTAs. */
-:root{
-  --bg:#ffffff; --soft:#f6f2ef; --soft-2:#efe8e2; --ink:#15120f; --text:#3b3631; --muted:#776e66; --line:#e6ded7;
-  --gold:#a9844d; --gold-soft:#f1e6d4; --ok:#2e7a4d; --no:#b9505f;
-  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
-  --body:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
-  --r:16px; color-scheme:light;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:400 16.5px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%;height:auto}
-button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.narrow{max-width:760px;margin-left:auto;margin-right:auto}
-h1,h2,h3{font-family:var(--display);color:var(--ink);letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
-h1{font-size:clamp(31px,7.4vw,52px);font-weight:800}
-h2{font-size:clamp(27px,5.6vw,40px);font-weight:800}
-h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
-.hl{background:linear-gradient(transparent 62%,var(--gold-soft) 62%);padding:0 .08em}
-.kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-.c{text-align:center}
-section{padding-block:72px}
-.soft{background:var(--soft)}
-.sec-head{display:grid;gap:12px;margin-bottom:36px}
-.sec-head p{color:var(--muted);font-size:17px}
-
-/* concept banner */
-.concept{background:var(--ink);color:#d9c6a5;text-align:center;font:500 12px/1.4 var(--body);padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
-
-/* header */
-header{border-bottom:1px solid var(--line);background:var(--bg)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
-.logo{font:700 19px/1 var(--display);letter-spacing:.34em;color:var(--ink)}
-.hdr-note{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
-.hdr-note b{color:var(--ink);font-weight:600}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 28px;border-radius:12px;background:var(--ink);color:#fff;
-  font:700 17px/1.1 var(--display);letter-spacing:-.005em;text-decoration:none;box-shadow:0 12px 28px -12px rgba(21,18,15,.55);transition:transform .15s,box-shadow .15s,background .15s}
-.btn:hover{transform:translateY(-2px);background:#000;box-shadow:0 18px 34px -14px rgba(21,18,15,.6)}
-.btn:active{transform:none}
-.btn .a{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#d9c6a5;color:var(--ink);font-size:15px;transition:transform .15s}
-.btn:hover .a{transform:translateX(3px)}
-.btn-full{width:100%}
-.cta-block{display:grid;justify-items:center;gap:10px;margin-top:40px}
-.cta-block .btn{width:min(100%,420px)}
-.reassure{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:13px;color:var(--muted)}
-.reassure span{display:inline-flex;align-items:center;gap:5px}
-.reassure svg{color:var(--ok)}
-
-/* hero */
-.hero{padding-block:36px 56px;background:linear-gradient(180deg,var(--soft) 0%,var(--bg) 100%)}
-.hero-grid{display:grid;gap:28px;align-items:start}
-.hero-copy{display:grid;gap:16px;min-width:0}
-.hero .sub{font-size:18px;color:var(--text)}
-.bullets{list-style:none;display:grid;gap:10px}
-.bullets li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;color:var(--ink);font-weight:500}
-.bullets li::before{content:"";width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
-.rating{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
-.stars{color:#e0a83a;letter-spacing:1.5px;font-size:16px;line-height:1}
-.rating b{color:var(--ink)}
-
-/* opt-in card */
-.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 30px 60px -34px rgba(60,40,20,.35)}
-.card-top{display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:center;padding-bottom:16px;margin-bottom:6px;border-bottom:1px dashed var(--line)}
-.card-top img{border-radius:6px;box-shadow:0 10px 20px -8px rgba(0,0,0,.45);transform:rotate(-3deg)}
-.card-top h3{font-size:18px;line-height:1.25}
-.card-top .tag{display:inline-block;margin-bottom:6px;background:var(--gold-soft);color:#7a5c2e;font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:6px}
-.card-top .meta{font-size:13px;color:var(--muted);margin-top:4px}
-.field{display:grid;gap:6px;margin-top:12px}
-.field label{font:600 13px/1 var(--body);color:var(--ink)}
-.field input{height:54px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:400 16px var(--body);padding:0 16px;outline:0;transition:border-color .15s,box-shadow .15s}
-.field input::placeholder{color:#aaa29a}
-.field input:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(21,18,15,.07)}
-.field input.err{border-color:var(--no);box-shadow:0 0 0 4px rgba(185,80,95,.1)}
-.err-msg{display:none;font-size:13px;color:var(--no)}
-.field input.err + .err-msg{display:block}
-.card .btn{margin-top:16px}
-.privacy{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:12px;font-size:12.5px;color:var(--muted);text-align:center}
-.ok{text-align:center;padding:18px 4px}
-.ok .tick{width:60px;height:60px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--ok);color:#fff;font-size:26px}
-.ok h3{font-size:24px;margin-bottom:6px}
-.ok p{font-size:15px}
-.ok .demo{font-size:12px;color:var(--muted);margin-top:10px}
-form.done{display:none}
-
-@media(min-width:960px){
-  .hero{padding-block:60px 80px}
-  .hero-grid{grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
-  .card{padding:30px}
-}
-
-/* trust strip */
-.strip{border-block:1px solid var(--line);background:var(--bg)}
-.strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
-.strip div{padding:16px 10px;text-align:center;font-size:13px;color:var(--muted)}
-.strip b{display:block;font:800 22px/1.1 var(--display);color:var(--ink);letter-spacing:-.02em}
-@media(min-width:760px){.strip .wrap{grid-template-columns:repeat(4,1fr)}.strip div+div{border-left:1px solid var(--line)}}
-
-/* pain */
-.pain{display:grid;gap:10px;max-width:640px;margin:0 auto}
-.pain li{list-style:none;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);font-weight:500}
-.pain li::before{content:"✕";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f7e3e6;color:var(--no);font-size:12px;font-weight:700}
-.turn{max-width:640px;margin:36px auto 0;text-align:center;display:grid;gap:12px}
-.turn h3{font-size:clamp(22px,4.6vw,28px);font-weight:800;letter-spacing:-.02em}
-
-/* cycle */
-.cycle-grid{display:grid;gap:40px;align-items:center}
-.cycle{position:relative;width:min(100%,380px);aspect-ratio:1;margin:0 auto}
-.cycle svg{position:absolute;inset:0;width:100%;height:100%}
-.node{position:absolute;width:37%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 10px;text-align:center;box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}
-.node b{display:block;font:700 15px/1.2 var(--display);color:var(--ink)}
-.node span{font-size:12px;color:var(--muted);line-height:1.3;display:block;margin-top:2px}
-.n1{left:31.5%;top:0}.n2{right:0;top:40%}.n3{left:31.5%;bottom:0}.n4{left:0;top:40%}
-.node b{font-size:14px}
-.core{position:absolute;inset:37.5%;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font:800 11.5px/1.15 var(--display);padding:4px}
-@media(min-width:420px){.core{font-size:13px}}
-@media(max-width:480px){.hdr-note .stars{display:none}}
-.core small{display:block;font:500 10px/1.3 var(--body);color:#d9c6a5;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
-.cycle-copy{display:grid;gap:14px;min-width:0}
-@media(min-width:900px){.cycle-grid{grid-template-columns:1fr 1fr;gap:64px}}
-
-/* inside */
-.inside{display:grid;gap:40px;align-items:center}
-.stack{position:relative;width:min(100%,420px);margin:0 auto;aspect-ratio:1/1.05}
-.stack img{position:absolute;width:56%;border-radius:8px;box-shadow:0 24px 44px -20px rgba(0,0,0,.5)}
-.stack .s1{left:0;top:10%;transform:rotate(-8deg)}
-.stack .s2{right:0;top:10%;transform:rotate(8deg)}
-.stack .s3{left:22%;top:0;z-index:2}
-.stack .pill{position:absolute;z-index:3;right:4%;bottom:6%;background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font:700 13px/1 var(--display)}
-.learn{list-style:none;display:grid;gap:12px;counter-reset:n;min-width:0}
-.learn li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-.learn li::before{content:counter(n);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold-soft);color:#7a5c2e;font:800 15px/1 var(--display)}
-.learn h3{font-size:16.5px;margin-bottom:3px}
-.learn p{font-size:14.5px;color:var(--muted);line-height:1.5}
-.learn li.key{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
-.learn li.key::before{background:var(--ink);color:#d9c6a5}
-@media(min-width:900px){.inside{grid-template-columns:.9fr 1.1fr;gap:64px}}
-
-/* results */
-.results{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.res{position:relative;border-radius:12px;overflow:hidden;background:var(--soft-2)}
-.res img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.res span{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.94);color:var(--ink);font:700 11.5px/1 var(--display);padding:7px 9px;border-radius:999px}
-.res.last span{background:var(--ink);color:#fff}
-.fine{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
-@media(min-width:760px){.results{gap:16px}.res span{left:14px;bottom:14px;font-size:13px}}
-
-/* reviews */
-.summary{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
-.summary .stars{font-size:20px}
-.reviews{display:grid;gap:14px}
-.rv{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:12px;align-content:start}
-.rv q{quotes:none;font:700 17.5px/1.35 var(--display);color:var(--ink);letter-spacing:-.01em}
-.rv p{font-size:14.5px;line-height:1.55}
-.who{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink);margin-top:2px}
-.who i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold-soft);color:#7a5c2e;font:800 14px/1 var(--display);font-style:normal}
-.who small{display:flex;align-items:center;gap:4px;font-weight:500;color:var(--ok);font-size:12px}
-@media(min-width:700px){.reviews{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.reviews{grid-template-columns:repeat(3,1fr)}}
-
-/* author */
-.author{display:grid;gap:20px;background:var(--ink);color:#e8e1d8;border-radius:22px;padding:32px 24px}
-.author h2{color:#fff}
-.author .kicker{color:#d9c6a5}
-.author blockquote{font:600 19px/1.45 var(--display);color:#fff;border-left:3px solid #d9c6a5;padding-left:16px;letter-spacing:-.01em}
-.author-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.author-stats div{background:rgba(255,255,255,.06);border-radius:12px;padding:14px 8px;text-align:center;font-size:12.5px;color:#bdb3a7}
-.author-stats b{display:block;font:800 24px/1.1 var(--display);color:#d9c6a5}
-@media(min-width:900px){.author{grid-template-columns:1.2fr 1fr;align-items:center;padding:52px;gap:48px}}
-
-/* faq */
-.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
-.faq details{border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font:700 16.5px/1.35 var(--display);color:var(--ink)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--soft);font-size:18px;transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 20px 18px;font-size:15.5px}
-
-/* final */
-.final-grid{display:grid;gap:32px;align-items:center}
-@media(min-width:900px){.final-grid{grid-template-columns:1fr 1fr;gap:64px}}
-
-footer{border-top:1px solid var(--line);padding-block:28px 110px;text-align:center;font-size:12.5px;color:var(--muted)}
-footer p+p{margin-top:6px}
-@media(min-width:900px){footer{padding-bottom:32px}}
-
-/* sticky (mobile) */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);
-  padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));
-  display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
-.sticky.show{transform:none}
-.sticky .t{flex:1;min-width:0;font-size:12.5px;line-height:1.3;color:var(--muted)}
-.sticky .t b{display:block;font:700 15px/1.2 var(--display);color:var(--ink)}
-.sticky .btn{min-height:48px;padding:0 18px;font-size:15px}
-@media(min-width:900px){.sticky{display:none}}
-
-/* modal (two-step opt-in) */
-.modal{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center;visibility:hidden}
-.modal.open{visibility:visible}
-.modal .bg{position:absolute;inset:0;background:rgba(21,18,15,.55);opacity:0;transition:opacity .25s}
-.modal.open .bg{opacity:1}
-.sheet{position:relative;width:100%;max-width:480px;max-height:94vh;overflow:auto;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);
-  border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}
-.sheet .card{border-radius:20px 20px 0 0;box-shadow:none;border-bottom:0}
-.modal.open .sheet{transform:none}
-.progress{display:flex;align-items:center;gap:10px;margin:2px 0 14px;font-size:12px;font-weight:600;color:var(--muted)}
-.progress .bar{flex:1;height:6px;border-radius:6px;background:var(--soft-2);overflow:hidden}
-.progress .bar i{display:block;height:100%;width:50%;background:var(--ok);border-radius:6px}
-.x{position:absolute;right:12px;top:12px;z-index:2;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--muted);font-size:16px}
-@media(min-width:700px){.modal{align-items:center}.sheet{border-radius:20px;transform:translateY(20px);opacity:0;transition:all .25s}.sheet .card{border-radius:20px;border-bottom:1px solid var(--line)}.modal.open .sheet{opacity:1}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="concept">Design concept for Befoure · Not the live site · Forms are a demo and collect no data</div>
 
+<div class="concept">Design concept for Befoure · Not the live site · Forms are a demo and collect no data</div>
+<div class="topbar">Free 12-page guide · Instant access · No card needed</div>
 <header><div class="wrap">
   <div class="logo">BEFOURE</div>
-  <div class="hdr-note"><span class="stars" aria-hidden="true">★★★★★</span><b>Free</b>&nbsp;lash guide</div>
+  <div class="hdr-r"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 · 10 reviews</span></div>
 </div></header>
 
-<!-- HERO: headline matches the guide title + inline opt-in above the fold -->
+<!-- 1. HERO: message match with the guide + quiz opt-in above the fold -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="kicker">Free guide from an 18-year lash artist</span>
-      <h1>The 7 Lash Mistakes Keeping Your <span class="hl">Natural Lashes Thin</span></h1>
-      <p class="sub">Plus the 10-second nightly fix that helps break the “stress-and-snap cycle” left behind by extensions, heavy mascara and harsh removal.</p>
-      <ul class="bullets">
+      <span class="label">Free guide from an 18-year lash artist</span>
+      <h1>The 7 Lash Mistakes Keeping Your Natural Lashes <em>Thin</em></h1>
+      <p class="sub">Plus the 10-second nightly fix that helps break the stress-and-snap cycle left behind by extensions, clusters, heavy mascara and harsh removal.</p>
+      <ul class="checks">
         <li>Why back-to-back extensions leave lashes looking sparse</li>
         <li>The removal habit that tugs lashes out every night</li>
-        <li>The exact 10-second ritual a lash artist recommends</li>
+        <li>The exact ritual a lash artist recommends, step by step</li>
       </ul>
-      <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>Loved by <b>verified Befoure customers</b></span></div>
-    </div>
-
-    <div class="card" id="optin-top">
-      <div class="card-top">
-        <img src="img/cover.jpg" alt="The 7 Lash Mistakes guide cover" width="88" height="124">
-        <div><span class="tag">Free PDF guide</span><h3>The 7 Lash Mistakes Keeping Your Lashes Thin</h3><div class="meta">12 pages · 5-minute read</div></div>
+      <div class="proofrow">
+        <span class="pill"><span class="stars">★★★★★</span> 5.0 from 10 reviews</span>
+        <span class="pill">Prostaglandin-free</span>
+        <span class="pill">Safe with extensions</span>
       </div>
-      <form class="lead-form" novalidate>
-        <div class="field"><label for="fn-top">First name</label><input id="fn-top" name="first_name" type="text" autocomplete="given-name" placeholder="e.g. Sarah"></div>
-        <div class="field"><label for="em-top">Email address</label><input id="em-top" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><span class="err-msg">Enter a valid email so we can send your guide.</span></div>
-        <button class="btn btn-full" type="submit">Send Me The Free Guide <span class="a" aria-hidden="true">→</span></button>
-        <div class="privacy"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>100% free. No spam. Unsubscribe any time.</div>
-      </form>
-      <div class="ok" hidden><div class="tick">✓</div><h3>Check your inbox</h3><p>Your Natural Lash Guide is on its way.</p><p class="demo">Concept demo: nothing was sent.</p></div>
     </div>
+    <div data-optin="hero"></div>
   </div>
 </section>
 
 <div class="strip"><div class="wrap">
-  <div><b>18 years</b>behind the lash chair</div>
-  <div><b>12 pages</b>no fluff</div>
-  <div><b>5 minutes</b>to read</div>
-  <div><b>$0</b>completely free</div>
+  <div><b>18 years</b>Lash artist</div>
+  <div><b>12 pages</b>No fluff</div>
+  <div><b>5 minutes</b>To read</div>
+  <div><b>$0</b>Always free</div>
 </div></div>
 
-<!-- PROBLEM -->
+<!-- 2. PROBLEM -->
 <section>
   <div class="wrap">
-    <div class="sec-head c narrow">
-      <span class="kicker">Sound familiar?</span>
-      <h2>You’re doing everything “right”, but your lashes still look sparse</h2>
+    <div class="head c narrow">
+      <span class="label">Sound familiar?</span>
+      <h2>You’re doing everything “right”. Your lashes still look <em>sparse.</em></h2>
     </div>
     <ul class="pain">
-      <li>You book extension refills just to hide the gaps</li>
+      <li>You book infills just to hide the gaps underneath</li>
       <li>You layer mascara over fragile, uneven lashes</li>
       <li>Under the bathroom light: short outer corners and sparse patches</li>
       <li>Every cover-up keeps you stuck paying for the next one</li>
     </ul>
     <div class="turn">
-      <h3>It’s not your lashes. It’s the cycle they’re stuck in.</h3>
-      <p>Most “fixes” add more stress to lashes that are already struggling. The guide shows you how to break that loop.</p>
+      <h3>It isn’t your lashes. It’s the <em>cycle</em> they’re stuck in.</h3>
+      <p>Most quick fixes add more stress to lashes that are already struggling. The guide shows you how to step out of that loop.</p>
     </div>
   </div>
 </section>
 
-<!-- CAUSE -->
-<section class="soft">
+<!-- 3. COST CALCULATOR (engagement + money framing) -->
+<section class="dark">
+  <div class="wrap">
+    <div class="head c narrow">
+      <span class="label">The real cost</span>
+      <h2>What are extensions <em>really</em> costing you?</h2>
+      <p>Set your salon’s infill price and how often you go.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-in">
+        <label for="price">Infill price <output id="priceOut">$80</output></label>
+        <input id="price" type="range" min="40" max="200" step="5" value="80" aria-describedby="priceOut">
+        <div class="range-ends"><span>$40</span><span>$200</span></div>
+        <div style="margin-top:22px"><div class="lbl">How often</div>
+          <div class="freq" role="group" aria-label="How often you get infills">
+            <button type="button" data-w="2" aria-pressed="false">Every 2 wks</button>
+            <button type="button" data-w="3" aria-pressed="true">Every 3 wks</button>
+            <button type="button" data-w="4" aria-pressed="false">Every 4 wks</button>
+          </div>
+        </div>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <span class="label">You spend about</span>
+        <div class="big"><span id="yearOut">$1,360</span><small> / year</small></div>
+        <p id="countOut">17 infills a year, plus glue, removal and the time in the chair.</p>
+        <div class="vs">
+          <div>Over 5 years<b id="fiveOut">$6,800</b></div>
+          <div class="g">The guide<b>$0</b></div>
+        </div>
+      </div>
+    </div>
+    <p class="fine">Estimate only, based on the price and frequency you choose.</p>
+    <div class="cta">
+      <button class="btn btn-gold" data-open>Show Me The Free Alternative <span class="arr">→</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CAUSE -->
+<section class="cream">
   <div class="wrap cycle-grid">
     <div class="cycle" role="img" aria-label="The stress-and-snap cycle: glue, curling, heavy mascara and harsh removal">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a9844d"/></marker></defs>
-        <circle cx="50" cy="50" r="36" fill="none" stroke="#e6ded7" stroke-width="1.2"/>
-        <path d="M70 21 A36 36 0 0 1 82 36" fill="none" stroke="#a9844d" stroke-width="1.2" marker-end="url(#ah)"/>
-        <path d="M80 70 A36 36 0 0 1 66 81" fill="none" stroke="#a9844d" stroke-width="1.2" marker-end="url(#ah)"/>
-        <path d="M30 80 A36 36 0 0 1 18 64" fill="none" stroke="#a9844d" stroke-width="1.2" marker-end="url(#ah)"/>
-        <path d="M20 30 A36 36 0 0 1 34 19" fill="none" stroke="#a9844d" stroke-width="1.2" marker-end="url(#ah)"/>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#866637"/></marker></defs>
+        <circle cx="50" cy="50" r="36" fill="none" stroke="#e3d9cc" stroke-width="1.2"/>
+        <path d="M70 21 A36 36 0 0 1 82 36" fill="none" stroke="#866637" stroke-width="1.2" marker-end="url(#ah)"/>
+        <path d="M80 70 A36 36 0 0 1 66 81" fill="none" stroke="#866637" stroke-width="1.2" marker-end="url(#ah)"/>
+        <path d="M30 80 A36 36 0 0 1 18 64" fill="none" stroke="#866637" stroke-width="1.2" marker-end="url(#ah)"/>
+        <path d="M20 30 A36 36 0 0 1 34 19" fill="none" stroke="#866637" stroke-width="1.2" marker-end="url(#ah)"/>
       </svg>
-      <div class="node n1"><b>Glue</b><span>extension adhesive</span></div>
+      <div class="node n1"><b>Glue</b><span>extensions &amp; clusters</span></div>
       <div class="node n2"><b>Curling</b><span>daily clamping</span></div>
       <div class="node n3"><b>Heavy mascara</b><span>layered every day</span></div>
       <div class="node n4"><b>Harsh removal</b><span>tugging at night</span></div>
       <div class="core"><div>Stress-and-snap<small>cycle</small></div></div>
     </div>
     <div class="cycle-copy">
-      <span class="kicker">The hidden cause</span>
-      <h2>The stress-and-snap cycle</h2>
-      <p>Glue, curling, heavy mascara and harsh removal leave natural lashes looking dry, brittle and uneven. Then you cover the damage with more of the same.</p>
+      <span class="label">The hidden cause</span>
+      <h2>The stress-and-snap <em>cycle</em></h2>
+      <p>Glue, curling, heavy mascara and harsh removal leave natural lashes looking dry, brittle and uneven. Then the damage gets covered with more of the same.</p>
       <p>After 18 years creating instant salon drama, Befoure’s founding lash artist developed a simple at-home ritual for women ready to stop hiding their natural lashes.</p>
-      <div class="cta-block" style="justify-items:start;margin-top:12px">
-        <button class="btn" data-open>Show Me How To Break It <span class="a" aria-hidden="true">→</span></button>
+      <div class="cta" style="margin-top:10px">
+        <button class="btn" data-open>Show Me How To Break It <span class="arr">→</span></button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- INSIDE THE GUIDE -->
+<!-- 5. INSIDE THE GUIDE -->
 <section>
   <div class="wrap">
-    <div class="sec-head c narrow">
-      <span class="kicker">What’s inside</span>
-      <h2>Everything you’ll learn in 5 minutes</h2>
+    <div class="head c narrow">
+      <span class="label">What’s inside</span>
+      <h2>Everything you’ll learn in <em>5 minutes</em></h2>
       <p>12 pages. 7 mistakes. One 10-second nightly fix. Most of the fixes take less time than reading about them.</p>
     </div>
     <div class="inside">
       <div class="stack">
-        <img class="s1" src="img/p3.jpg" alt="Guide page: mistake 1">
-        <img class="s2" src="img/p10.jpg" alt="Guide page: the 10-second nightly fix">
-        <img class="s3" src="img/cover.jpg" alt="Guide cover">
-        <div class="pill">12 pages · Free</div>
+        <img class="s1" src="img/p3.jpg" alt="Guide page: mistake 1" loading="lazy">
+        <img class="s2" src="img/p10.jpg" alt="Guide page: the 10-second nightly fix" loading="lazy">
+        <img class="s3" src="img/cover.jpg" alt="The 7 Lash Mistakes guide cover" loading="lazy">
+        <div class="tag">12 pages · Free</div>
       </div>
       <ol class="learn">
         <li><div><h3>The everyday lash stressors</h3><p>The habits that keep lashes looking brittle, plus the simple swaps.</p></div></li>
@@ -345,177 +159,212 @@ footer p+p{margin-top:6px}
         <li class="key"><div><h3>The 10-second nightly fix</h3><p>The exact ritual a qualified lash artist recommends for longer, fuller-looking lashes.</p></div></li>
       </ol>
     </div>
-    <div class="cta-block">
-      <button class="btn" data-open>Get My Free Guide <span class="a" aria-hidden="true">→</span></button>
-      <div class="reassure"><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12.5l4 4 10-10"/></svg>Instant access</span><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12.5l4 4 10-10"/></svg>No card needed</span></div>
+    <div class="cta">
+      <button class="btn" data-open>Get My Free Guide <span class="arr">→</span></button>
+      <div class="ticks"><span>Instant access</span><span>No card needed</span></div>
     </div>
   </div>
 </section>
 
-<!-- RESULTS -->
-<section class="soft">
+<!-- 6. RESULTS -->
+<section class="dark">
   <div class="wrap">
-    <div class="sec-head c narrow">
-      <span class="kicker">Real results</span>
-      <h2>What 3 weeks of the nightly ritual looks like</h2>
+    <div class="head c narrow">
+      <span class="label">Day one to week three</span>
+      <h2>Real lashes. <em>Real results.</em></h2>
+      <p>Real photos from a customer following the nightly ritual for three weeks.</p>
     </div>
     <div class="results">
       <div class="res"><img src="img/day1.jpg" alt="Lashes on day 1" loading="lazy"><span>Day 1</span></div>
       <div class="res"><img src="img/week2.jpg" alt="Lashes at week 2" loading="lazy"><span>Week 2</span></div>
       <div class="res last"><img src="img/week3.jpg" alt="Lashes at week 3" loading="lazy"><span>Week 3</span></div>
     </div>
-    <p class="fine">Real Befoure customers, shared with permission. Individual results may vary.</p>
+    <p class="fine">Customer photos, shared with permission. Individual results may vary.</p>
   </div>
 </section>
 
-<!-- REVIEWS -->
+<!-- 7. FOUNDER -->
+<section class="cream">
+  <div class="wrap">
+    <div class="founder">
+      <span class="label">A note from our lash artist</span>
+      <blockquote>After 18 years of lash work, I’d seen too many clients lose their natural lashes to glue and infills. I made Befoure so you could love your own lashes again. No salon, no compromise.</blockquote>
+      <div class="rule"></div>
+      <cite>Founding lash artist, Befoure<small>18 years in the lash industry</small></cite>
+    </div>
+  </div>
+</section>
+
+<!-- 8. REVIEWS -->
 <section>
   <div class="wrap">
-    <div class="sec-head c narrow">
-      <span class="kicker">Reviews</span>
-      <h2>Women who stopped hiding their lashes</h2>
-      <div class="summary"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 from the verified reviews below</span></div>
+    <div class="head c narrow">
+      <span class="label">Reviews</span>
+      <h2>Women who stopped <em>hiding</em> their lashes</h2>
+      <div class="summary"><b>5.0</b><span class="stars" aria-hidden="true">★★★★★</span><span>from 10 verified reviews</span></div>
     </div>
     <div class="reviews">
-      <article class="rv"><span class="stars">★★★★★</span><q>“Thank you for bringing them back from the dead.”</q><p>I honestly had no hope for my lashes after using eyelash extensions for 4-5 years straight and curling them everyday… it’s made me feel so much better about myself having fluffy full lashes and not having to wear fake ones.</p><div class="who"><i>H</i><div>Hayley<small>✓ Verified customer</small></div></div></article>
-      <article class="rv"><span class="stars">★★★★★</span><q>“Finally confident without extensions.”</q><p>My lashes have never been so healthy, long and thick, after only 3 weeks of using… It’s reversed the damage caused from years of lash extensions.</p><div class="who"><i>T</i><div>Tenisee<small>✓ Verified customer</small></div></div></article>
-      <article class="rv"><span class="stars">★★★★★</span><q>“No more false lashes for me!!”</q><p>The results were so quick and noticeable very quickly. I’ll keep using this until it runs out and then I’m ordering more. The change in my lashes is crazy!!!</p><div class="who"><i>L</i><div>Lebooker<small>✓ Verified customer</small></div></div></article>
-      <article class="rv"><span class="stars">★★★★★</span><q>“Noticeable growth after the first week.”</q><p>I’ve used one other brand of lash serum before &amp; sadly I didn’t notice a difference, but honestly after the first week of using BEFOURE I could actually see noticeable growth in my lashes.</p><div class="who"><i>M</i><div>Marnie<small>✓ Verified customer</small></div></div></article>
-      <article class="rv"><span class="stars">★★★★★</span><q>“Naturally fuller, without extensions.”</q><p>What I love most is that my lashes look naturally fuller without needing extensions or heaps of mascara. It’s so easy to add into my everyday routine.</p><div class="who"><i>S</i><div>Skye<small>✓ Verified customer</small></div></div></article>
-      <article class="rv"><span class="stars">★★★★★</span><q>“So much thicker after 2 weeks.”</q><p>Love this product so much my lash’s are so much thicker now and I noticed change after 2 weeks.</p><div class="who"><i>G</i><div>Gabriellamoore<small>✓ Verified customer</small></div></div></article>
+      <article class="rv feature"><span class="stars">★★★★★</span><q>“She no longer feels the need to wear lash clusters.”</q><p>My daughter had been wearing lash clusters for months and they completely destroyed her natural lashes, leaving her with huge gaps… Now, six weeks later, the difference is absolutely incredible. She is finally confident enough to embrace her natural lashes. As a mum, seeing the confidence this has given my daughter has been just as amazing as seeing the results themselves.</p><div class="who"><i>J</i><div>Jaime Crichton<small>✓ Verified customer</small></div></div></article>
+      <article class="rv"><span class="stars">★★★★★</span><q>“Thank you for bringing them back from the dead.”</q><p>I honestly had no hope for my lashes after using eyelash extensions for 4-5 years straight and curling them everyday… not having to wear fake ones and feel so comfortable in my natural appearance.</p><div class="who"><i>H</i><div>Hayley<small>✓ Verified customer</small></div></div></article>
+      <article class="rv"><span class="stars">★★★★★</span><q>“Finally confident without extensions.”</q><p>My lashes have never been so healthy, long and thick, after only 3 weeks of using… I am finally confident without them.</p><div class="who"><i>T</i><div>Tenisee<small>✓ Verified customer</small></div></div></article>
+      <article class="rv"><span class="stars">★★★★★</span><q>“Naturally fuller, without heaps of mascara.”</q><p>What I love most is that my lashes look naturally fuller without needing extensions or heaps of mascara. It’s so easy to add into my everyday routine.</p><div class="who"><i>S</i><div>Skye<small>✓ Verified customer</small></div></div></article>
     </div>
     <p class="fine">Verified Befoure customers. Individual results may vary.</p>
-    <div class="cta-block">
-      <button class="btn" data-open>Yes, Send Me The Guide <span class="a" aria-hidden="true">→</span></button>
+    <div class="cta">
+      <button class="btn" data-open>Yes, Send Me The Guide <span class="arr">→</span></button>
     </div>
   </div>
 </section>
 
-<!-- AUTHOR -->
-<section style="padding-top:0">
+<!-- 9. FAQ (objections) -->
+<section class="cream">
   <div class="wrap">
-    <div class="author">
-      <div style="display:grid;gap:14px">
-        <span class="kicker">Who wrote this guide</span>
-        <h2>18 years applying extensions. Now she’s showing you how to live without them.</h2>
-        <blockquote>No pressure and no arm-twisting. Just the lessons from 18 years behind the lash chair.</blockquote>
-      </div>
-      <div class="author-stats">
-        <div><b>18</b>years as a lash artist</div>
-        <div><b>7</b>mistakes she sees daily</div>
-        <div><b>10s</b>nightly fix</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="soft">
-  <div class="wrap">
-    <div class="sec-head c narrow"><span class="kicker">Questions</span><h2>Before you grab your copy</h2></div>
+    <div class="head c narrow"><span class="label">Questions</span><h2>Good to <em>know.</em></h2></div>
     <div class="faq">
-      <details open><summary>Is the guide really free?</summary><p>Yes. Enter your first name and email and the guide is sent straight to your inbox. No card, no catch.</p></details>
+      <details open><summary>Is the guide really free?</summary><p>Yes. Pick your lash concern, enter your first name and email, and the guide is sent straight to your inbox. No card and nothing to buy.</p></details>
       <details><summary>How long does it take to read?</summary><p>About five minutes. It’s 12 pages, and most of the fixes take less time than reading about them.</p></details>
-      <details><summary>I’m still wearing extensions. Is this for me?</summary><p>Yes. The guide covers why back-to-back extensions leave lashes looking sparse and the gentler habits that help, whether you keep your extensions or not.</p></details>
-      <details><summary>Who wrote it?</summary><p>Befoure’s founding lash artist, who spent 18 years applying extensions before creating an at-home ritual for natural lashes.</p></details>
-      <details><summary>Will you spam me?</summary><p>No. You’ll get the guide and the occasional lash tip. Every email has a one-click unsubscribe link.</p></details>
+      <details><summary>I still wear extensions or clusters. Is it for me?</summary><p>Yes. The guide covers why back-to-back extensions leave lashes looking sparse and the gentler habits that help, whether you keep wearing them or not.</p></details>
+      <details><summary>Who wrote it?</summary><p>Befoure’s founding lash artist, who spent 18 years in the lash industry before creating an at-home ritual for natural lashes.</p></details>
+      <details><summary>Will you spam me?</summary><p>No. You’ll get the guide and a few short lash tips. Every email has a one-click unsubscribe link.</p></details>
     </div>
   </div>
 </section>
 
-<!-- FINAL OPT-IN -->
+<!-- 10. FINAL OPT-IN -->
 <section>
   <div class="wrap final-grid">
     <div style="display:grid;gap:16px">
-      <span class="kicker">Last step</span>
-      <h2>Stop covering up your lashes. Start fixing them tonight.</h2>
-      <ul class="bullets">
+      <span class="label">Last step</span>
+      <h2>Stop covering up your lashes. <em>Start tonight.</em></h2>
+      <ul class="checks">
         <li>All 7 mistakes, explained in plain English</li>
         <li>The 10-second nightly fix, step by step</li>
         <li>Free, instant, and yours to keep</li>
       </ul>
     </div>
-    <div class="card" id="optin-bottom">
-      <div class="card-top">
-        <img src="img/cover.jpg" alt="" width="88" height="124">
-        <div><span class="tag">Free PDF guide</span><h3>The 7 Lash Mistakes Keeping Your Lashes Thin</h3><div class="meta">12 pages · 5-minute read</div></div>
-      </div>
-      <form class="lead-form" novalidate>
-        <div class="field"><label for="fn-bot">First name</label><input id="fn-bot" name="first_name" type="text" autocomplete="given-name" placeholder="e.g. Sarah"></div>
-        <div class="field"><label for="em-bot">Email address</label><input id="em-bot" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><span class="err-msg">Enter a valid email so we can send your guide.</span></div>
-        <button class="btn btn-full" type="submit">Send Me The Free Guide <span class="a" aria-hidden="true">→</span></button>
-        <div class="privacy">100% free. No spam. Unsubscribe any time.</div>
-      </form>
-      <div class="ok" hidden><div class="tick">✓</div><h3>Check your inbox</h3><p>Your Natural Lash Guide is on its way.</p><p class="demo">Concept demo: nothing was sent.</p></div>
-    </div>
+    <div data-optin="final"></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
+    <div class="logo">BEFOURE</div>
     <p>© 2026 Befoure. All rights reserved.</p>
-    <p>Results shown are from real customers and may vary.</p>
+    <p>Customer photos and reviews shared with permission. Individual results may vary.</p>
   </div>
 </footer>
 
 <div class="sticky" id="sticky">
   <div class="t"><b>Free Lash Guide</b>12 pages · 5-minute read</div>
-  <button class="btn" data-open>Get It Free <span class="a" aria-hidden="true">→</span></button>
+  <button class="btn btn-gold" data-open>Get It Free</button>
 </div>
 
 <div class="modal" id="modal" aria-hidden="true">
   <div class="bg" data-close></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-label="Get your free guide">
     <button class="x" data-close aria-label="Close">✕</button>
-    <div class="card">
-      <div class="progress"><span>Step 2 of 2</span><div class="bar"><i></i></div></div>
-      <div class="card-top">
-        <img src="img/cover.jpg" alt="" width="88" height="124">
-        <div><span class="tag">Almost there</span><h3>Where should we send your free guide?</h3><div class="meta">12 pages · 5-minute read</div></div>
-      </div>
-      <form class="lead-form" novalidate>
-        <div class="field"><label for="fn-mod">First name</label><input id="fn-mod" name="first_name" type="text" autocomplete="given-name" placeholder="e.g. Sarah"></div>
-        <div class="field"><label for="em-mod">Email address</label><input id="em-mod" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><span class="err-msg">Enter a valid email so we can send your guide.</span></div>
-        <button class="btn btn-full" type="submit">Send Me The Free Guide <span class="a" aria-hidden="true">→</span></button>
-        <div class="privacy">100% free. No spam. Unsubscribe any time.</div>
-      </form>
-      <div class="ok" hidden><div class="tick">✓</div><h3>Check your inbox</h3><p>Your Natural Lash Guide is on its way.</p><p class="demo">Concept demo: nothing was sent.</p></div>
-    </div>
+    <div data-optin="modal"></div>
   </div>
 </div>
 
+<!-- Two-step opt-in: concern (micro-commitment + segmentation) → name/email -->
+<template id="optin-tpl">
+  <div class="optin" data-step="1">
+    <div class="optin-top">
+      <img src="img/cover.jpg" alt="" width="72" height="101">
+      <div><b>The 7 Lash Mistakes Keeping Your Lashes Thin</b><small>FREE GUIDE · 12 PAGES · 5-MIN READ</small></div>
+    </div>
+    <div class="optin-body">
+      <div class="progress"><span class="ptxt">Step 1 of 2</span><div class="bar"><i></i></div></div>
+      <div class="step1">
+        <p class="q">What’s your biggest lash concern?</p>
+        <div class="opts">
+          <button type="button" class="opt" data-c="damaged"><span class="ic">✦</span><b>Damaged by extensions</b><span>Gaps after lashes or clusters</span></button>
+          <button type="button" class="opt" data-c="sparse"><span class="ic">✦</span><b>Sparse or gappy</b><span>Patchy, uneven lash line</span></button>
+          <button type="button" class="opt" data-c="short"><span class="ic">✦</span><b>Short lashes</b><span>Never get past a certain point</span></button>
+          <button type="button" class="opt" data-c="sensitive"><span class="ic">✦</span><b>Sensitive eyes</b><span>Need something gentle</span></button>
+        </div>
+      </div>
+      <div class="step2">
+        <div class="chosen"><span>Your concern: <b class="cname"></b></span><button type="button" class="back">Change</button></div>
+        <p class="personal"></p>
+        <form novalidate>
+          <div class="field"><label>First name</label><input name="first_name" type="text" autocomplete="given-name" placeholder="e.g. Sarah"></div>
+          <div class="field"><label>Email address</label><input name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><span class="err-msg">Enter a valid email so we can send your guide.</span></div>
+          <button class="btn btn-full" type="submit">Send My Free Guide <span class="arr">→</span></button>
+          <div class="privacy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>100% free. No spam. Unsubscribe any time.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</template>
+
 <script>
 (function(){
+  var CONCERNS={
+    damaged:{name:'Damaged by extensions',line:'We’ll point you to <b>Mistake 3: why back-to-back extensions leave lashes sparse</b>, the section written for you.'},
+    sparse:{name:'Sparse or gappy',line:'Start with <b>Mistake 1: the everyday lash stressors</b>. It explains where the gaps come from.'},
+    short:{name:'Short lashes',line:'Don’t skip <b>Mistake 4: the curler mistake</b> and the 10-second nightly fix at the end.'},
+    sensitive:{name:'Sensitive eyes',line:'Read <b>Mistake 2: the removal habit</b> first. It’s the gentlest change you can make tonight.'}
+  };
+  var tpl=document.getElementById('optin-tpl'), n=0;
+  document.querySelectorAll('[data-optin]').forEach(function(slot){
+    var node=tpl.content.firstElementChild.cloneNode(true), id=++n, src=slot.getAttribute('data-optin');
+    node.querySelectorAll('input').forEach(function(inp){var i=inp.name+'-'+id;inp.id=i;inp.previousElementSibling.setAttribute('for',i)});
+    slot.appendChild(node); wire(node,src);
+  });
+
+  function wire(box,src){
+    var ptxt=box.querySelector('.ptxt'), concern=null, form=box.querySelector('form'), em=form.querySelector('[type=email]');
+    box.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
+      concern=b.dataset.c; var c=CONCERNS[concern];
+      box.querySelector('.cname').textContent=c.name; box.querySelector('.personal').innerHTML=c.line;
+      box.dataset.step='2'; ptxt.textContent='Step 2 of 2';
+      // Live build: fbq('trackCustom','QuizAnswer',{concern:concern}) for audience building
+      var f=form.querySelector('input'); if(window.matchMedia('(min-width:700px)').matches) f.focus();
+    })});
+    box.querySelector('.back').addEventListener('click',function(){box.dataset.step='1';ptxt.textContent='Step 1 of 2'});
+    em.addEventListener('input',function(){em.classList.remove('err')});
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim())){em.classList.add('err');em.focus();return}
+      var name=(form.first_name.value||'').trim().slice(0,40);
+      // Live build: POST to Shopify/Klaviyo with tag "lash-guide" + concern, fire Meta Lead (pixel + CAPI, shared event_id), then redirect.
+      location.href='thank-you.html?c='+encodeURIComponent(concern||'')+'&n='+encodeURIComponent(name)+'&src='+src;
+    });
+  }
+
+  // Modal (mid-page CTAs)
   var modal=document.getElementById('modal'), sticky=document.getElementById('sticky');
-  function openM(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';sticky.classList.remove('show');
-    setTimeout(function(){var i=modal.querySelector('input');if(i&&window.matchMedia('(min-width:700px)').matches)i.focus()},300)}
+  function openM(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';sticky.classList.remove('show')}
   function closeM(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';onScroll()}
   document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openM)});
   document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',closeM)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
 
-  // Demo submit: validate, then show success. No data leaves the page.
-  document.querySelectorAll('.lead-form').forEach(function(f){
-    var em=f.querySelector('input[type=email]');
-    em.addEventListener('input',function(){em.classList.remove('err')});
-    f.addEventListener('submit',function(e){
-      e.preventDefault();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim())){em.classList.add('err');em.focus();return}
-      f.classList.add('done'); f.nextElementSibling.hidden=false;
-      // Live build: fire Meta Lead here, then redirect to a thank-you / offer page.
-    });
-  });
-
-  // Sticky CTA: show once the hero form is off-screen, hide while any form is visible.
-  var forms=[document.getElementById('optin-top'),document.getElementById('optin-bottom')];
+  // Sticky CTA on mobile: after the hero form scrolls away, hidden while a form is on screen
+  var hero=document.querySelector('[data-optin="hero"]'), fin=document.querySelector('[data-optin="final"]');
   function vis(el){var r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
-  function onScroll(){
-    var past=document.getElementById('optin-top').getBoundingClientRect().bottom<0;
-    sticky.classList.toggle('show',past&&!forms.some(vis)&&!modal.classList.contains('open'));
-  }
+  function onScroll(){sticky.classList.toggle('show',hero.getBoundingClientRect().bottom<0&&!vis(fin)&&!modal.classList.contains('open'))}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Cost calculator
+  var price=document.getElementById('price'), weeks=3;
+  var perYear={2:26,3:17,4:13};
+  function money(v){return '$'+v.toLocaleString('en-AU')}
+  function calc(){
+    var p=+price.value, k=perYear[weeks], y=p*k;
+    document.getElementById('priceOut').textContent=money(p);
+    document.getElementById('yearOut').textContent=money(y);
+    document.getElementById('fiveOut').textContent=money(y*5);
+    document.getElementById('countOut').textContent=k+' infills a year, plus glue, removal and the time in the chair.';
+  }
+  price.addEventListener('input',calc);
+  document.querySelectorAll('.freq button').forEach(function(b){b.addEventListener('click',function(){
+    weeks=+b.dataset.w; document.querySelectorAll('.freq button').forEach(function(x){x.setAttribute('aria-pressed',x===b)}); calc();
+  })});
+  calc();
 })();
 </script>
-
 </body>
 </html>
