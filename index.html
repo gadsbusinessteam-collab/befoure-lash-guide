@@ -24,6 +24,9 @@
 .hv-sound.on .w{display:none}
 .hv-sound.on span{display:none}
 .hv-dhead{display:none}
+.hv-play{position:absolute;z-index:3;left:50%;top:38%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(16,14,12,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M8 5.5v13l11-6.5z'/%3E%3C/svg%3E") 56% 50%/30px no-repeat;border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+.hv-play[hidden]{display:none}
+
 .hv .h2-grid{padding-top:14px}
 @media(min-width:960px){
   .hv{display:block}
@@ -48,6 +51,7 @@
   <div class="hv-media">
     <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="media/jamie-poster.jpg" src="media/jamie-480.mp4"></video>
     <span class="h2-chip"><span class="stars">★★★★★</span> Jamie · Week 2</span>
+    <button class="hv-play" id="heroPlay" type="button" aria-label="Play Jamie's video" hidden></button>
     <button class="hv-sound" id="heroSound" type="button" aria-label="Turn sound on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M23 9l-6 6M17 9l6 6"/></svg><span>Tap for sound</span></button>
     <div class="hv-over wrap">
       <span class="label">Free guide · From an 18-year lash artist</span>
@@ -397,6 +401,15 @@
 
   // Hero video: muted autoplay, tap to hear Jamie
   var hv=document.getElementById('heroVid'), hs=document.getElementById('heroSound');
+  // Fallback: if the phone blocks autoplay (e.g. iPhone Low Power Mode), show a big play button
+  var hp=document.getElementById('heroPlay');
+  if(hv&&hp){
+    var showIfPaused=function(){ if(hv.paused) hp.hidden=false; };
+    var pr=hv.play(); if(pr&&pr.catch) pr.catch(showIfPaused);
+    setTimeout(showIfPaused,1500);
+    hp.addEventListener('click',function(){ hv.muted=false; hv.currentTime=0; hv.play(); hp.hidden=true; if(hs){hs.classList.add('on');} });
+    hv.addEventListener('playing',function(){ hp.hidden=true; });
+  }
   if(hv&&hs){hs.addEventListener('click',function(){
     hv.muted=!hv.muted; if(!hv.muted){hv.currentTime=0;hv.play();}
     hs.classList.toggle('on',!hv.muted); hs.setAttribute('aria-label',hv.muted?'Turn sound on':'Turn sound off');
