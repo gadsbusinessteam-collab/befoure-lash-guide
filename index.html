@@ -9,8 +9,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-lashes.webp" type="image/webp" media="(max-width: 959px)">
+<link rel="preload" as="image" href="media/jamie-poster.jpg">
 <link rel="stylesheet" href="styles.css">
+<style>
+/* video-first hero */
+.hv-media{position:relative;aspect-ratio:1/1;max-height:440px;overflow:hidden;background:#000}
+.hv-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 36%}
+.hv-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,14,12,0) 50%,rgba(16,14,12,.8) 78%,var(--ink) 100%);pointer-events:none}
+.hv-over{position:absolute;left:0;right:0;bottom:10px;z-index:2;display:grid;gap:8px}
+.hv-over .label{color:var(--gold)}
+.hv-over h1{color:#fff;font-size:clamp(28px,7.6vw,36px);line-height:1.12;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hv-over h1 em{color:var(--gold)}
+.hv-sound{position:absolute;z-index:3;right:max(14px,env(safe-area-inset-right,0px));top:12px;display:inline-flex;align-items:center;gap:6px;background:rgba(16,14,12,.72);backdrop-filter:blur(6px);color:#fff;font:600 11.5px/1 var(--sans);padding:8px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.hv-sound.on .w{display:none}
+.hv-sound.on span{display:none}
+.hv-dhead{display:none}
+.hv .h2-grid{padding-top:14px}
+@media(min-width:960px){
+  .hv{display:block}
+  .hv-media{position:absolute;right:max(24px,calc((100vw - 1120px)/2 + 20px));top:56px;width:min(360px,30vw);aspect-ratio:9/16;max-height:none;border-radius:10px;box-shadow:0 40px 80px -30px #000,0 0 0 1px rgba(205,177,132,.25);z-index:3}
+  .hv-media video{object-position:50% 50%}
+  .hv-media::after,.hv-over{display:none}
+  .hv-dhead{display:grid;gap:16px}
+  .hv .h2-grid{grid-template-columns:minmax(0,1fr) min(360px,30vw);padding-block:56px 72px;min-height:760px;align-items:start}
+}
+</style>
 </head>
 <body>
 
@@ -20,17 +43,23 @@
   <div class="hdr-r"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 · 10 reviews</span></div>
 </div></header>
 
-<!-- 1. HERO: lashes first (visual), one clear promise, quiz opt-in on the first screen -->
-<section class="hero2">
-  <div class="h2-media">
-    <picture><source srcset="img/hero-lashes.webp" type="image/webp"><img src="img/hero-lashes.jpg" alt="Befoure customer showing her natural lashes" width="780" height="412" fetchpriority="high"></picture>
-    <span class="h2-chip"><span class="stars">★★★★★</span> Real Befoure customer</span>
-    <img class="h2-cover" src="img/cover.jpg" alt="The 7 Lash Mistakes guide cover" width="88" height="124">
+<!-- 1. HERO (video-first variant): Jamie's testimonial autoplays muted, headline overlaid, quiz right below -->
+<section class="hero2 hv">
+  <div class="hv-media">
+    <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="media/jamie-poster.jpg" src="media/jamie-480.mp4"></video>
+    <span class="h2-chip"><span class="stars">★★★★★</span> Jamie · Week 2</span>
+    <button class="hv-sound" id="heroSound" type="button" aria-label="Turn sound on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M23 9l-6 6M17 9l6 6"/></svg><span>Tap for sound</span></button>
+    <div class="hv-over wrap">
+      <span class="label">Free guide · From an 18-year lash artist</span>
+      <h1>The 7 Lash Mistakes Keeping Your Natural Lashes <em class="swash">Thin<svg viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9.5C28 4 70 2.5 117 6.5"/><path d="M14 12c24-3.5 52-4.5 80-3"/></svg></em></h1>
+    </div>
   </div>
   <div class="wrap h2-grid">
     <div class="h2-main">
-      <span class="label">Free guide · From an 18-year lash artist</span>
-      <h1>The 7 Lash Mistakes Keeping Your Natural Lashes <em class="swash">Thin<svg viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9.5C28 4 70 2.5 117 6.5"/><path d="M14 12c24-3.5 52-4.5 80-3"/></svg></em></h1>
+      <div class="hv-dhead">
+        <span class="label">Free guide · From an 18-year lash artist</span>
+        <h1>The 7 Lash Mistakes Keeping Your Natural Lashes <em class="swash">Thin<svg viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9.5C28 4 70 2.5 117 6.5"/><path d="M14 12c24-3.5 52-4.5 80-3"/></svg></em></h1>
+      </div>
       <p class="sub">Plus the 10-second nightly fix. 12 pages, a 5-minute read, and completely free.</p>
       <div data-optin="hero"></div>
       <div class="h2-trust">
@@ -38,11 +67,7 @@
         <div><span class="stars">★★★★★</span> <b>5.0</b> from 10 reviews<br><span class="muted">Prostaglandin-free · Safe with extensions</span></div>
       </div>
     </div>
-    <div class="h2-side" aria-hidden="true">
-      <picture><source srcset="img/hero-portrait.webp" type="image/webp"><img class="por" src="img/hero-portrait.jpg" alt="" width="760" height="950" loading="lazy"></picture>
-      <img class="cov" src="img/cover.jpg" alt="" loading="lazy">
-      <div class="bubble"><span class="stars">★★★★★</span><q>“Thank you for bringing them back from the dead.”</q><small>Hayley, verified customer</small></div>
-    </div>
+    <div class="hv-side"></div>
   </div>
 </section>
 
@@ -78,9 +103,9 @@
       <p>It’s not too late for your natural lashes. Unfiltered videos from Befoure customers, tap to play.</p>
     </div>
     <div class="ugc" id="ugc">
+      <figure class="vid"><video playsinline preload="none" poster="img/ugc3.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/d664136ae388407aa711a15892460e3b/d664136ae388407aa711a15892460e3b.HD-1080p-7.2Mbps-101835208.mp4?v=0"></video><button class="play" aria-label="Play Jamie's video"></button><figcaption><span class="tagw">Week 2</span><b>Jamie</b><span class="stars">★★★★★</span></figcaption></figure>
       <figure class="vid"><video playsinline preload="none" poster="img/ugc1.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/cb23c3b9def14175ad551d05e304e9f7/cb23c3b9def14175ad551d05e304e9f7.HD-1080p-2.5Mbps-101834574.mp4?v=0"></video><button class="play" aria-label="Play Martina's video"></button><figcaption><span class="tagw">Week 2</span><b>Martina</b><span class="stars">★★★★★</span></figcaption></figure>
       <figure class="vid"><video playsinline preload="none" poster="img/ugc2.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/3ad34661f1d642599d9417aa780268e4/3ad34661f1d642599d9417aa780268e4.HD-1080p-7.2Mbps-101834655.mp4?v=0"></video><button class="play" aria-label="Play Hailey and Analise's video"></button><figcaption><span class="tagw">Natural lashes</span><b>Hailey &amp; Analise</b><span class="stars">★★★★★</span></figcaption></figure>
-      <figure class="vid"><video playsinline preload="none" poster="img/ugc3.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/d664136ae388407aa711a15892460e3b/d664136ae388407aa711a15892460e3b.HD-1080p-7.2Mbps-101835208.mp4?v=0"></video><button class="play" aria-label="Play Jamie's video"></button><figcaption><span class="tagw">Week 2</span><b>Jamie</b><span class="stars">★★★★★</span></figcaption></figure>
       <figure class="vid"><video playsinline preload="none" poster="img/ugc4.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/e05e4bf2daaf40c7971886dd9045b30a/e05e4bf2daaf40c7971886dd9045b30a.HD-1080p-7.2Mbps-101837122.mp4?v=0"></video><button class="play" aria-label="Play Kirsty's video"></button><figcaption><span class="tagw">Week 2</span><b>Kirsty</b><span class="stars">★★★★★</span></figcaption></figure>
     </div>
     <p class="fine">Shared with permission. Individual results may vary.</p>
@@ -369,6 +394,13 @@
   function vis(el){var r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
   function onScroll(){sticky.classList.toggle('show',hero.getBoundingClientRect().bottom<0&&!vis(fin)&&!modal.classList.contains('open'))}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Hero video: muted autoplay, tap to hear Jamie
+  var hv=document.getElementById('heroVid'), hs=document.getElementById('heroSound');
+  if(hv&&hs){hs.addEventListener('click',function(){
+    hv.muted=!hv.muted; if(!hv.muted){hv.currentTime=0;hv.play();}
+    hs.classList.toggle('on',!hv.muted); hs.setAttribute('aria-label',hv.muted?'Turn sound on':'Turn sound off');
+  });}
 
   // UGC videos: tap to play one at a time
   var vids=[].slice.call(document.querySelectorAll('.vid'));

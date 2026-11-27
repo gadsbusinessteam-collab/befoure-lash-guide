@@ -444,3 +444,4 @@ h3,.turn h3,.match h3{font-family:var(--sans);font-weight:600;letter-spacing:-.0
 .hero2 h1 em.swash path+path{stroke-width:1.2;opacity:.55;animation-delay:.8s}
 @keyframes swash{to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.hero2 h1 em.swash path{animation:none;stroke-dashoffset:0}}
+.hv-over h1 em.swash{text-shadow:none;filter:drop-shadow(0 2px 10px rgba(0,0,0,.5))}
