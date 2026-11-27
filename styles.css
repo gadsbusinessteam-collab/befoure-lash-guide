@@ -304,4 +304,41 @@ footer p+p{margin-top:6px}
 .formula li:last-child{border-bottom:0}
 @media(min-width:760px){.formula{grid-template-columns:1.2fr 1fr}}
 
+/* mobile-first hero: quiz on the first screen, details after it */
+.m-after{display:none}
+@media(max-width:959px){
+  .topbar{display:none}
+  .hero{padding-block:22px 48px}
+  .hero-grid{gap:18px}
+  .hero-copy{gap:12px}
+  .hero h1{font-size:clamp(30px,8.4vw,40px)}
+  .hero .sub{font-size:15.5px;line-height:1.55}
+  .d-only{display:none!important}
+  .m-after{display:grid;gap:14px}
+  .optin-top{grid-template-columns:52px 1fr;padding:12px 14px}
+  .optin-top b{font-size:16px}
+  .optin-body{padding:16px 14px 14px}
+  .q{font-size:19px;margin-bottom:10px}
+  .opt{padding:11px 10px}
+}
+
+/* concern icons */
+.opt .ic{width:36px;height:24px;border-radius:6px}
+.opt .ic svg{width:26px;height:17px;fill:none;stroke:var(--gold-text);stroke-width:1.6;stroke-linecap:round}
+
+/* UGC videos */
+.ugc{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*max(20px,env(safe-area-inset-left,0px)));padding:0 max(20px,env(safe-area-inset-left,0px)) 6px;scrollbar-width:none}
+.ugc::-webkit-scrollbar{display:none}
+.vid{position:relative;flex:0 0 62%;max-width:260px;scroll-snap-align:center;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.vid .play{position:absolute;inset:0;width:100%;display:grid;place-items:center}
+.vid .play::before{content:"";width:58px;height:58px;border-radius:50%;background:rgba(16,14,12,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M8 5.5v13l11-6.5z'/%3E%3C/svg%3E") 55% 50%/24px no-repeat;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(4px);transition:opacity .2s}
+.vid.on .play::before{opacity:0}
+.vid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));display:grid;gap:3px;pointer-events:none;transition:opacity .2s}
+.vid.on figcaption{opacity:0}
+.vid figcaption b{color:#fff;font:500 16px/1.2 var(--serif)}
+.vid figcaption .stars{font-size:12px}
+.tagw{justify-self:start;background:var(--gold);color:var(--ink);font:600 9.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:5px 7px}
+@media(min-width:900px){.ugc{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0;overflow:visible}.vid{max-width:none}}
+
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
