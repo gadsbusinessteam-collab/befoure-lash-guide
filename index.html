@@ -9,46 +9,39 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-lashes.webp" type="image/webp" media="(max-width: 959px)">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="concept">Design concept for Befoure · Not the live site · Forms are a demo and collect no data</div>
-<div class="topbar">Free 12-page guide · Instant access · No card needed</div>
+<div class="concept">Design concept for Befoure · Not the live site · Demo form, no data collected</div>
 <header><div class="wrap">
   <div class="logo">BEFOURE</div>
   <div class="hdr-r"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 · 10 reviews</span></div>
 </div></header>
 
-<!-- 1. HERO: message match with the guide + quiz opt-in above the fold -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="label">Free guide from an 18-year lash artist</span>
+<!-- 1. HERO: lashes first (visual), one clear promise, quiz opt-in on the first screen -->
+<section class="hero2">
+  <div class="h2-media">
+    <picture><source srcset="img/hero-lashes.webp" type="image/webp"><img src="img/hero-lashes.jpg" alt="Befoure customer showing her natural lashes" width="780" height="412" fetchpriority="high"></picture>
+    <span class="h2-chip"><span class="stars">★★★★★</span> Real Befoure customer</span>
+    <img class="h2-cover" src="img/cover.jpg" alt="The 7 Lash Mistakes guide cover" width="88" height="124">
+  </div>
+  <div class="wrap h2-grid">
+    <div class="h2-main">
+      <span class="label">Free guide · From an 18-year lash artist</span>
       <h1>The 7 Lash Mistakes Keeping Your Natural Lashes <em>Thin</em></h1>
-      <p class="sub">Plus the 10-second nightly fix that helps break the stress-and-snap cycle left behind by extensions, clusters, heavy mascara and harsh removal.</p>
-      <ul class="checks d-only">
-        <li>Why back-to-back extensions leave lashes looking sparse</li>
-        <li>The removal habit that tugs lashes out every night</li>
-        <li>The exact ritual a lash artist recommends, step by step</li>
-      </ul>
-      <div class="proofrow d-only">
-        <span class="pill"><span class="stars">★★★★★</span> 5.0 from 10 reviews</span>
-        <span class="pill">Prostaglandin-free</span>
-        <span class="pill">Safe with extensions</span>
+      <p class="sub">Plus the 10-second nightly fix. 12 pages, a 5-minute read, and completely free.</p>
+      <div data-optin="hero"></div>
+      <div class="h2-trust">
+        <div class="avs"><img src="img/ugc1.jpg" alt=""><img src="img/ugc2.jpg" alt=""><img src="img/ugc4.jpg" alt=""></div>
+        <div><span class="stars">★★★★★</span> <b>5.0</b> from 10 reviews<br><span class="muted">Prostaglandin-free · Safe with extensions</span></div>
       </div>
     </div>
-    <div data-optin="hero"></div>
-    <div class="m-after">
-      <ul class="checks">
-        <li>Why back-to-back extensions leave lashes looking sparse</li>
-        <li>The removal habit that tugs lashes out every night</li>
-        <li>The exact ritual a lash artist recommends, step by step</li>
-      </ul>
-      <div class="proofrow">
-        <span class="pill">Prostaglandin-free</span>
-        <span class="pill">Safe with extensions</span>
-      </div>
+    <div class="h2-side" aria-hidden="true">
+      <picture><source srcset="img/hero-portrait.webp" type="image/webp"><img class="por" src="img/hero-portrait.jpg" alt="" width="760" height="950" loading="lazy"></picture>
+      <img class="cov" src="img/cover.jpg" alt="" loading="lazy">
+      <div class="bubble"><span class="stars">★★★★★</span><q>“Thank you for bringing them back from the dead.”</q><small>Hayley, verified customer</small></div>
     </div>
   </div>
 </section>
@@ -76,6 +69,27 @@
     <div class="turn">
       <h3>It isn’t your lashes. It’s the <em>cycle</em> they’re stuck in.</h3>
       <p>Most quick fixes add more stress to lashes that are already struggling. The guide shows you how to step out of that loop.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2b. PROOF EARLY: real faces right after the problem -->
+<section class="cream">
+  <div class="wrap">
+    <div class="head c narrow">
+      <span class="label">Real customers</span>
+      <h2>Seen on <em>real lashes.</em></h2>
+      <p>It’s not too late for your natural lashes. Unfiltered videos from Befoure customers, tap to play.</p>
+    </div>
+    <div class="ugc" id="ugc">
+      <figure class="vid"><video playsinline preload="none" poster="img/ugc1.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/cb23c3b9def14175ad551d05e304e9f7/cb23c3b9def14175ad551d05e304e9f7.HD-1080p-2.5Mbps-101834574.mp4?v=0"></video><button class="play" aria-label="Play Martina's video"></button><figcaption><span class="tagw">Week 2</span><b>Martina</b><span class="stars">★★★★★</span></figcaption></figure>
+      <figure class="vid"><video playsinline preload="none" poster="img/ugc2.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/3ad34661f1d642599d9417aa780268e4/3ad34661f1d642599d9417aa780268e4.HD-1080p-7.2Mbps-101834655.mp4?v=0"></video><button class="play" aria-label="Play Hailey and Analise's video"></button><figcaption><span class="tagw">Natural lashes</span><b>Hailey &amp; Analise</b><span class="stars">★★★★★</span></figcaption></figure>
+      <figure class="vid"><video playsinline preload="none" poster="img/ugc3.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/d664136ae388407aa711a15892460e3b/d664136ae388407aa711a15892460e3b.HD-1080p-7.2Mbps-101835208.mp4?v=0"></video><button class="play" aria-label="Play Jamie's video"></button><figcaption><span class="tagw">Week 2</span><b>Jamie</b><span class="stars">★★★★★</span></figcaption></figure>
+      <figure class="vid"><video playsinline preload="none" poster="img/ugc4.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/e05e4bf2daaf40c7971886dd9045b30a/e05e4bf2daaf40c7971886dd9045b30a.HD-1080p-7.2Mbps-101837122.mp4?v=0"></video><button class="play" aria-label="Play Kirsty's video"></button><figcaption><span class="tagw">Week 2</span><b>Kirsty</b><span class="stars">★★★★★</span></figcaption></figure>
+    </div>
+    <p class="fine">Shared with permission. Individual results may vary.</p>
+    <div class="cta">
+      <button class="btn" data-open>Get The Free Guide <span class="arr">→</span></button>
     </div>
   </div>
 </section>
@@ -192,21 +206,6 @@
     </div>
     <p class="fine">Customer photos, shared with permission. Individual results may vary.</p>
 
-    <div class="head c narrow" style="margin:64px auto 28px">
-      <span class="label">Real customers</span>
-      <h2>Seen on <em>real lashes.</em></h2>
-      <p>Unfiltered videos from Befoure customers. Tap to play.</p>
-    </div>
-    <div class="ugc" id="ugc">
-      <figure class="vid"><video playsinline preload="none" poster="img/ugc1.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/cb23c3b9def14175ad551d05e304e9f7/cb23c3b9def14175ad551d05e304e9f7.HD-1080p-2.5Mbps-101834574.mp4?v=0"></video><button class="play" aria-label="Play Martina's video"></button><figcaption><span class="tagw">Week 2</span><b>Martina</b><span class="stars">★★★★★</span></figcaption></figure>
-      <figure class="vid"><video playsinline preload="none" poster="img/ugc2.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/3ad34661f1d642599d9417aa780268e4/3ad34661f1d642599d9417aa780268e4.HD-1080p-7.2Mbps-101834655.mp4?v=0"></video><button class="play" aria-label="Play Hailey and Analise's video"></button><figcaption><span class="tagw">Natural lashes</span><b>Hailey &amp; Analise</b><span class="stars">★★★★★</span></figcaption></figure>
-      <figure class="vid"><video playsinline preload="none" poster="img/ugc3.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/d664136ae388407aa711a15892460e3b/d664136ae388407aa711a15892460e3b.HD-1080p-7.2Mbps-101835208.mp4?v=0"></video><button class="play" aria-label="Play Jamie's video"></button><figcaption><span class="tagw">Week 2</span><b>Jamie</b><span class="stars">★★★★★</span></figcaption></figure>
-      <figure class="vid"><video playsinline preload="none" poster="img/ugc4.jpg" src="https://befoure.com.au/cdn/shop/videos/c/vp/e05e4bf2daaf40c7971886dd9045b30a/e05e4bf2daaf40c7971886dd9045b30a.HD-1080p-7.2Mbps-101837122.mp4?v=0"></video><button class="play" aria-label="Play Kirsty's video"></button><figcaption><span class="tagw">Week 2</span><b>Kirsty</b><span class="stars">★★★★★</span></figcaption></figure>
-    </div>
-    <p class="fine">Shared with permission. Individual results may vary.</p>
-    <div class="cta">
-      <button class="btn btn-gold" data-open>Get The Free Guide <span class="arr">→</span></button>
-    </div>
   </div>
 </section>
 
